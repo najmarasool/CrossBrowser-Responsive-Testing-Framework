@@ -1,0 +1,12 @@
+{
+  "customer": {
+    "firstName": "Ayesha",
+    "lastName": "Khan",
+    "zipCode": "54000"
+  },
+  "singleProduct": "Sauce Labs Backpack",
+  "productsToBuy": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "crossbrowser-responsive-testing-framework",
+  "version": "1.0.0",
+  "description": "Company-level Cypress framework for cross-browser and responsive testing of a full e-commerce checkout flow across multiple viewports, with a reusable custom command library and GitHub Actions CI/CD integration",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:edge": "cypress run --browser edge"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
